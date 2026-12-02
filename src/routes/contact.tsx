@@ -26,6 +26,8 @@ const TOPICS = [
   "General Question",
 ];
 
+const CONTACT_SCRIPT_URL = import.meta.env.VITE_CONTACT_SCRIPT_URL ?? "";
+
 function ContactPage() {
   const [formData, setFormData] = useState({
     name: "",
@@ -37,19 +39,42 @@ function ContactPage() {
 
   const [submitted, setSubmitted] = useState(false);
   const [loading, setLoading] = useState(false);
+  const [error, setError] = useState<string | null>(null);
 
-  const handleSubmit = (e: FormEvent) => {
+  const handleSubmit = async (e: FormEvent) => {
     e.preventDefault();
     if (!formData.name.trim() || !formData.email.trim() || !formData.message.trim()) {
-      alert("Please fill in your name, email, and message.");
+      setError("Please fill in your name, email, and message.");
       return;
     }
 
+    setError(null);
     setLoading(true);
-    setTimeout(() => {
-      setLoading(false);
+
+    try {
+      if (CONTACT_SCRIPT_URL) {
+        const body = new URLSearchParams({
+          name: formData.name.trim(),
+          email: formData.email.trim(),
+          phone: formData.phone.trim(),
+          topic: formData.topic,
+          message: formData.message.trim(),
+        });
+
+        await fetch(CONTACT_SCRIPT_URL, {
+          method: "POST",
+          mode: "no-cors",
+          body,
+        });
+      } else {
+        await new Promise((resolve) => setTimeout(resolve, 600));
+      }
       setSubmitted(true);
-    }, 600);
+    } catch {
+      setError("Unable to send your message right now. Please try again or email us directly.");
+    } finally {
+      setLoading(false);
+    }
   };
 
   const handleReset = () => {
@@ -60,6 +85,7 @@ function ContactPage() {
       topic: "LiFi Lamp Inquiry",
       message: "",
     });
+    setError(null);
     setSubmitted(false);
   };
 
@@ -199,6 +225,12 @@ function ContactPage() {
                         className="w-full rounded-xl border border-border/80 bg-slate-50/50 px-4 py-3 text-sm text-foreground placeholder:text-muted-foreground/60 focus:border-primary focus:bg-white focus:outline-none focus:ring-2 focus:ring-primary/20 transition-all resize-y"
                       />
                     </div>
+
+                    {error && (
+                      <div className="rounded-xl border border-rose-200 bg-rose-50 px-4 py-3 text-xs font-medium text-rose-700">
+                        {error}
+                      </div>
+                    )}
 
                     {/* Submit */}
                     <div className="pt-2 flex items-center justify-between">
