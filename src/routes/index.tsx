@@ -102,7 +102,7 @@ function Hero() {
         >
           UNBREAKABLE OPTICAL VELOCITY:{" "}
           <span className="bg-gradient-to-r from-primary via-cyan-600 to-blue-700 bg-clip-text text-transparent">
-            ZERO LATENCY, TOTAL POWER
+            ZERO LATENCY, RAW POWER
           </span>
         </h1>
 
