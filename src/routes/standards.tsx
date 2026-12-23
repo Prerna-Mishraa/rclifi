@@ -31,10 +31,10 @@ const TECHNICAL_ADVANTAGES = [
   {
     icon: Radio,
     title: "Reduced Radio-Frequency Congestion",
-    badge: "10,000× Spectrum Capacity",
+    badge: "1,000× Spectrum Capacity",
     highlight: "Unclogging the Saturated 2.4 / 5 / 6 GHz Bands",
     description:
-      "Modern Wi-Fi is choked by billions of smartphones, IoT devices, and neighboring routers competing for limited radio frequency spectrum. Li-Fi operates in the vast, unregulated optical spectrum (infrared and visible light) spanning over 400 Terahertz—providing more than 10,000 times the total bandwidth capacity of the entire radio frequency spectrum combined.",
+      "Modern Wi-Fi is choked by billions of smartphones, IoT devices, and neighboring routers competing for limited radio frequency spectrum. Li-Fi operates in the vast, unregulated optical spectrum (infrared and visible light) spanning 400–790 THZ—providing more than 1,000 times the total bandwidth capacity of the entire radio frequency spectrum combined.",
     benefits: [
       "Zero interference with Wi-Fi, 5G, Bluetooth, or radar",
       "Immune to microwave, elevator motor, and industrial RF noise",
@@ -76,8 +76,8 @@ const COMPARISON_ROWS = [
   {
     feature: "Transmission Medium",
     wifi: "Radio Frequency (2.4 GHz, 5 GHz, 6 GHz)",
-    lifi: "Light Waves (Near-Infrared & Visible Light: 400–800 THz)",
-    winner: "LiFi (10,000x wider bandwidth spectrum)",
+    lifi: "Light Waves (Near-Infrared & Visible Light: 400–790 THZ)",
+    winner: "LiFi (1,000x wider bandwidth spectrum)",
   },
   {
     feature: "Signal Penetration & Security",
@@ -243,7 +243,7 @@ function StandardsPage() {
                 <div className="text-[11px] font-bold uppercase tracking-wider text-muted-foreground mt-1">Ratified by IEEE</div>
               </div>
               <div className="rounded-2xl border border-border bg-white/80 p-4 backdrop-blur shadow-sm text-center">
-                <div className="text-2xl sm:text-3xl font-extrabold text-cyan-600 font-mono">400+ THz</div>
+                <div className="text-2xl sm:text-3xl font-extrabold text-cyan-600 font-mono">400–790 THZ</div>
                 <div className="text-[11px] font-bold uppercase tracking-wider text-muted-foreground mt-1">Optical Spectrum</div>
               </div>
               <div className="rounded-2xl border border-border bg-white/80 p-4 backdrop-blur shadow-sm text-center">
@@ -570,7 +570,7 @@ function StandardsPage() {
                   Bring Standardized Optical Wireless to Your Facility
                 </h2>
                 <p className="text-sm sm:text-base leading-relaxed text-slate-300">
-                  RC LiFi assists commercial enterprises, healthcare systems, and defense contractors in designing, deploying, and managing carrier-grade IEEE 802.11bb optical wireless cells.
+                  RC LIFI assists commercial enterprises, healthcare systems, and defense contractors in designing, deploying, and managing carrier-grade IEEE 802.11bb optical wireless cells.
                 </p>
               </div>
 

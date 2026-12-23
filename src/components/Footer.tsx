@@ -15,7 +15,7 @@ const socialLinks = [
   },
   {
     label: "LinkedIn",
-    href: "https://www.linkedin.com/in/rc-li-fi-392260442?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
+    href: "https://www.linkedin.com/company/rclifi",
     icon: <Linkedin className="h-4 w-4" />,
   },
   {
@@ -45,7 +45,7 @@ export function Footer() {
             <RcLiFiLogo className="h-16 sm:h-20 w-auto" variant="light" />
 
             <p className="max-w-md text-sm leading-relaxed text-slate-400">
-              Bridging light-speed LiFi and next-gen Wi-Fi 7. RC LiFi delivers physical-layer security, zero RF congestion, and uncompromised optical wireless performance for homes, executive workspaces, and critical enterprise environments.
+              Bridging light-speed LiFi and next-gen Wi-Fi 7. RC LIFI delivers physical-layer security, zero RF congestion, and uncompromised optical wireless performance for homes, executive workspaces, and critical enterprise environments.
             </p>
 
             <a
@@ -128,7 +128,7 @@ export function Footer() {
         </div>
 
         <div className="mt-16 border-t border-slate-800/80 pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500 gap-4">
-          <div>© {new Date().getFullYear()} RC LiFi. Light Fidelity Wireless Technology. All rights reserved.</div>
+          <div>© {new Date().getFullYear()} RC LIFI. Light Fidelity Wireless Technology. All rights reserved.</div>
           <div className="flex gap-6">
             <Link to="/privacy" className="hover:text-slate-300 transition-colors">Privacy Policy</Link>
             <Link to="/terms" className="hover:text-slate-300 transition-colors">Terms of Service</Link>

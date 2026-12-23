@@ -26,7 +26,7 @@ const SUPPORTED_GAMES: GameItem[] = [
     category: "open-world",
     badge: "Next-Gen Open World",
     description:
-      "Massive online multiplayer demands uncompromising bandwidth. RC LiFi eliminates asset-streaming stutters, rubberbanding, and server packet delays across Vice City with instantaneous gigabit optical wireless.",
+      "Massive online multiplayer demands uncompromising bandwidth. RC LIFI eliminates asset-streaming stutters, rubberbanding, and server packet delays across Vice City with instantaneous gigabit optical wireless.",
     image: "/gta6-hero.jpg",
     latencyBenefit: "Sub-1ms packet turnaround for 100+ player lobbies",
   },
@@ -136,7 +136,7 @@ function GamerPage() {
                 Play Without Limits
               </h1>
               <p className="max-w-2xl mx-auto text-base md:text-xl text-white/95 font-medium drop-shadow-md leading-relaxed">
-                Experience ultra-smooth, zero-latency gaming. With RC LiFi, you get optical gigabit throughput and zero interference for the most demanding open-world sagas like <strong className="text-cyan-300">GTA 6</strong>, high-stakes raids in <strong className="text-cyan-300">World of Warcraft</strong>, and pro competitive shooters.
+                Experience ultra-smooth, zero-latency gaming. With RC LIFI, you get optical gigabit throughput and zero interference for the most demanding open-world sagas like <strong className="text-cyan-300">GTA 6</strong>, high-stakes raids in <strong className="text-cyan-300">World of Warcraft</strong>, and pro competitive shooters.
               </p>
             </div>
           </div>

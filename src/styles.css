@@ -41,7 +41,7 @@
 :root {
   --radius: 1rem;
 
-  /* RC LiFi brand colors - Premium Light Aesthetic with Luminous Cyan Accents */
+  /* RC LIFI brand colors - Premium Light Aesthetic with Luminous Cyan Accents */
   --deep: oklch(0.25 0.15 255);           /* Deep brand blue */
   --deep-foreground: oklch(0.99 0 0);
   --cyan-glow: oklch(0.65 0.20 215);      /* Luminous cyan accent */

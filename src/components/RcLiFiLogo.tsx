@@ -17,7 +17,7 @@ export function RcLiFiLogo({
     <div className={`inline-flex items-center justify-center select-none ${className}`}>
       <img
         src={logoSrc}
-        alt="RC LiFi Logo"
+        alt="RC LIFI Logo"
         className="h-full w-auto object-contain drop-shadow-sm transition-transform duration-300"
         loading="eager"
       />

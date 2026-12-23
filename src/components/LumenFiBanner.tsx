@@ -24,7 +24,7 @@ export function LumenFiBanner() {
                   Order the LiFi Lamp on LumenLiFi
                 </h2>
                 <p className="max-w-xl text-sm leading-relaxed text-slate-300">
-                  RC LiFi delivers official Lumen LiFi systems. Customize finishes, explore technical specs, and complete pre-orders directly on the official store.
+                  RC LIFI delivers official Lumen LiFi systems. Customize finishes, explore technical specs, and complete pre-orders directly on the official store.
                 </p>
               </div>
             </div>

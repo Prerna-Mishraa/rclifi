@@ -272,7 +272,7 @@ function ContactPage() {
                   </div>
                   <div>
                     <h3 className="text-lg font-bold text-foreground">Robert White</h3>
-                    <p className="text-xs font-semibold text-primary">Founder · RC LiFi</p>
+                    <p className="text-xs font-semibold text-primary">Founder · RC LIFI</p>
                   </div>
                 </div>
 
