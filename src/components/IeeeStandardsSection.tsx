@@ -22,10 +22,10 @@ const TECHNICAL_ADVANTAGES = [
   {
     icon: Radio,
     title: "Reduced Radio-Frequency Congestion",
-    badge: "10,000× Spectrum Capacity",
+    badge: "1,000× Spectrum Capacity",
     highlight: "Unclogging the Saturated 2.4 / 5 / 6 GHz Bands",
     description:
-      "Modern Wi-Fi is choked by billions of smartphones, IoT gadgets, and neighbor routers competing for limited radio spectrum. Li-Fi operates in the unregulated optical spectrum (infrared and visible light) spanning over 400 Terahertz—providing more than 10,000 times the total bandwidth capacity of the entire radio frequency spectrum combined.",
+      "Modern Wi-Fi is choked by billions of smartphones, IoT gadgets, and neighbor routers competing for limited radio spectrum. Li-Fi operates in the unregulated optical spectrum (infrared and visible light) spanning 400–790 THZ—providing more than 1,000 times the total bandwidth capacity of the entire radio frequency spectrum combined.",
     benefits: [
       "Zero interference with Wi-Fi, 5G, Bluetooth, or radar",
       "Immune to microwave, motor, and industrial RF noise",
@@ -325,7 +325,7 @@ export function IeeeStandardsSection() {
                 Official Standards Compliance
               </span>
               <h4 className="text-2xl font-bold sm:text-3xl text-white">
-                RC LiFi Products Align with IEEE 802.11bb Frameworks
+                RC LIFI Products Align with IEEE 802.11bb Frameworks
               </h4>
               <p className="text-sm leading-relaxed text-slate-300">
                 Our optical wireless hardware and the LumenFi Lamp ecosystem are engineered to conform with IEEE 802.11bb protocols, providing carrier-grade compatibility with existing enterprise switches and routers.

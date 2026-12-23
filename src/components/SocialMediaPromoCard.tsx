@@ -20,14 +20,14 @@ Key Highlights:
 🌿 100% RF-Radiation Free — Safe for sensitive healthcare, defense, and living environments
 💡 Dual-Role Luminaire — Luxury interior decor lamp with built-in LiFi
 
-RC LiFi is proud to partner with Lumen LiFi and showcase the official LiFi Lamp.
+RC LIFI is proud to partner with Lumen LiFi and showcase the official LiFi Lamp.
 
 👉 Pre-order your LumenFi LiFi Lamp today: ${LUMEN.product}
 Learn more about optical wireless technology: https://rclifi.com
 
 #LiFi #OpticalWireless #CyberSecurity #TechInnovation #NetworkEngineering #IEEE80211bb #SmartLighting #RCLiFi #LumenFi`,
 
-    x: `⚡ Light Speed Ahead: Meet the LumenFi LiFi Lamp by RC LiFi!
+    x: `⚡ Light Speed Ahead: Meet the LumenFi LiFi Lamp by RC LIFI!
 
 💡 1 Gbps+ Optical Speed
 ⏱️ < 1ms Ultra-Low Latency
@@ -80,7 +80,7 @@ Link in bio to pre-order your LiFi Lamp today!
             {/* Overlay badge */}
             <div className="absolute top-3 left-3 flex items-center gap-1.5 rounded-full bg-black/70 px-3 py-1 text-[11px] font-bold text-cyan-300 backdrop-blur-md border border-cyan-400/30">
               <Sparkles className="h-3 w-3" />
-              <span>Official RC LiFi Promotional Asset</span>
+              <span>Official RC LIFI Promotional Asset</span>
             </div>
 
             <div className="absolute bottom-3 right-3 rounded-md bg-black/80 px-2.5 py-1 text-[10px] font-mono text-slate-300 backdrop-blur-md border border-white/10">
@@ -100,7 +100,7 @@ Link in bio to pre-order your LiFi Lamp today!
               Promotional Visual & Ready-to-Post Campaign
             </h3>
             <p className="text-sm leading-relaxed text-slate-300">
-              Prepared for RC LiFi's company channels (LinkedIn, X/Twitter, Instagram). Highlight the LumenFi Lamp's revolutionary features with this high-converting marketing creative.
+              Prepared for RC LIFI's company channels (LinkedIn, X/Twitter, Instagram). Highlight the LumenFi Lamp's revolutionary features with this high-converting marketing creative.
             </p>
           </div>
 

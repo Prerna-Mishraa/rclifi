@@ -64,7 +64,7 @@ export function LegalPageLayout({ initialTab = "privacy" }: LegalPageLayoutProps
                 Last Updated: October 2026
               </span>
               <span>•</span>
-              <span>RC LiFi LLC</span>
+              <span>RC LIFI LLC</span>
               <span>•</span>
               <span>Lubbock, Texas</span>
             </div>
@@ -148,10 +148,10 @@ function PrivacyPolicyContent() {
           Zero-Sale Data Privacy Guarantee
         </div>
         <h2 className="text-2xl sm:text-3xl font-extrabold text-foreground tracking-tight">
-          RC LiFi Privacy Policy
+          RC LIFI Privacy Policy
         </h2>
         <p className="text-sm sm:text-base text-muted-foreground leading-relaxed">
-          At RC LiFi ("RC LiFi", "we", "us", or "our"), privacy is not an afterthought—it is the foundational premise of our company. Just as our Light Fidelity (LiFi) hardware restricts communication physically within room boundaries so it cannot bleed into public streets or neighboring units, we apply the exact same uncompromising philosophy to protecting your personal and corporate data.
+          At RC LIFI ("RC LIFI", "we", "us", or "our"), privacy is not an afterthought—it is the foundational premise of our company. Just as our Light Fidelity (LiFi) hardware restricts communication physically within room boundaries so it cannot bleed into public streets or neighboring units, we apply the exact same uncompromising philosophy to protecting your personal and corporate data.
         </p>
       </div>
 
@@ -226,7 +226,7 @@ function PrivacyPolicyContent() {
             We Never Sell, Rent, or Monetize Your Personal Data
           </div>
           <p className="text-xs text-emerald-800 leading-relaxed">
-            RC LiFi does not participate in third-party data brokerage, advertising networks, or user profiling. We share information only with trusted infrastructure processors (such as secure email servers and Cloudflare hosting) strictly necessary to deliver this site under binding confidentiality agreements.
+            RC LIFI does not participate in third-party data brokerage, advertising networks, or user profiling. We share information only with trusted infrastructure processors (such as secure email servers and Cloudflare hosting) strictly necessary to deliver this site under binding confidentiality agreements.
           </p>
         </div>
       </section>
@@ -241,7 +241,7 @@ function PrivacyPolicyContent() {
           Our online platforms utilize Transport Layer Security (TLS 1.3) with 256-bit AES encryption for all data in transit. Internally, customer communications are stored in cryptographically secured environments with restricted access.
         </p>
         <p className="text-sm text-muted-foreground leading-relaxed">
-          For clients deploying RC LiFi hardware, optical transmission provides physical-layer confinement: data is modulated across 400–800 THz light waves that cannot penetrate drywall, curtains, or opaque glass, permanently neutralizing remote RF packet sniffing.
+          For clients deploying RC LIFI hardware, optical transmission provides physical-layer confinement: data is modulated across 400–790 THZ light waves that cannot penetrate drywall, curtains, or opaque glass, permanently neutralizing remote RF packet sniffing.
         </p>
       </section>
 
@@ -252,7 +252,7 @@ function PrivacyPolicyContent() {
           Your Rights Under Privacy Laws (CCPA, TDPSA, GDPR)
         </h3>
         <p className="text-sm text-muted-foreground leading-relaxed">
-          Regardless of your jurisdiction, RC LiFi respects your universal right to data dignity. You have the right to:
+          Regardless of your jurisdiction, RC LIFI respects your universal right to data dignity. You have the right to:
         </p>
         <ul className="grid gap-2 sm:grid-cols-2 text-xs text-slate-700">
           <li className="flex items-center gap-2 rounded-xl border border-border/80 bg-slate-50 p-3">
@@ -284,7 +284,7 @@ function PrivacyPolicyContent() {
           For any privacy questions, access requests, or regulatory inquiries, contact us directly:
         </p>
         <div className="rounded-2xl border border-border/80 bg-slate-50 p-6 space-y-3 text-sm text-slate-700">
-          <div className="font-bold text-foreground">RC LiFi LLC — Privacy Office</div>
+          <div className="font-bold text-foreground">RC LIFI LLC — Privacy Office</div>
           <div className="flex items-center gap-2">
             <MapPin className="h-4 w-4 text-primary shrink-0" />
             <span>7 Briercroft Office Park, Lubbock, Texas 79412, USA</span>
@@ -315,10 +315,10 @@ function TermsOfServiceContent() {
           Terms of Use &amp; Service Agreement
         </div>
         <h2 className="text-2xl sm:text-3xl font-extrabold text-foreground tracking-tight">
-          RC LiFi Terms &amp; Conditions
+          RC LIFI Terms &amp; Conditions
         </h2>
         <p className="text-sm sm:text-base text-muted-foreground leading-relaxed">
-          Welcome to RC LiFi. These Terms and Conditions ("Terms") govern your access to and use of rclifi.com (the "Website"), as well as all technical whitepapers, architectural specifications, inquiries, and commercial engagement provided by RC LiFi LLC.
+          Welcome to RC LIFI. These Terms and Conditions ("Terms") govern your access to and use of rclifi.com (the "Website"), as well as all technical whitepapers, architectural specifications, inquiries, and commercial engagement provided by RC LIFI LLC.
         </p>
       </div>
 
@@ -340,10 +340,10 @@ function TermsOfServiceContent() {
           Proprietary Rights &amp; Intellectual Property
         </h3>
         <p className="text-sm text-muted-foreground leading-relaxed">
-          All materials published on this Website—including but not limited to technical schematics, optical wireless network topologies, patent-pending optical engineering designs, the RC LiFi logo, text, graphics, photographic assets, and software code—are the proprietary intellectual property of RC LiFi LLC and Robert White, protected under United States and international copyright, trademark, and patent laws.
+          All materials published on this Website—including but not limited to technical schematics, optical wireless network topologies, patent-pending optical engineering designs, the RC LIFI logo, text, graphics, photographic assets, and software code—are the proprietary intellectual property of RC LIFI LLC and Robert White, protected under United States and international copyright, trademark, and patent laws.
         </p>
         <div className="rounded-2xl border border-amber-500/20 bg-amber-50/50 p-4 text-xs text-amber-900 leading-relaxed">
-          <strong>Notice:</strong> No content or schematics from this Website may be copied, reproduced, reverse-engineered, republished, transmitted, or distributed in any form without prior express written permission from RC LiFi leadership.
+          <strong>Notice:</strong> No content or schematics from this Website may be copied, reproduced, reverse-engineered, republished, transmitted, or distributed in any form without prior express written permission from RC LIFI leadership.
         </div>
       </section>
 
@@ -385,7 +385,7 @@ function TermsOfServiceContent() {
           Disclaimer of Warranties
         </h3>
         <p className="text-sm text-muted-foreground leading-relaxed">
-          This Website and all included informational content are provided on an "AS IS" and "AS AVAILABLE" basis without warranties of any kind, whether express, statutory, or implied. RC LiFi makes no warranties that the site will be uninterrupted, error-free, or entirely free from minor typographical inaccuracies.
+          This Website and all included informational content are provided on an "AS IS" and "AS AVAILABLE" basis without warranties of any kind, whether express, statutory, or implied. RC LIFI makes no warranties that the site will be uninterrupted, error-free, or entirely free from minor typographical inaccuracies.
         </p>
       </section>
 
@@ -396,7 +396,7 @@ function TermsOfServiceContent() {
           Limitation of Liability
         </h3>
         <p className="text-sm text-muted-foreground leading-relaxed">
-          To the maximum extent permitted by applicable law, in no event shall RC LiFi LLC, its officers, directors, employees, or founder Robert White be liable for any direct, indirect, punitive, incidental, special, or consequential damages resulting from your use of or inability to access this Website.
+          To the maximum extent permitted by applicable law, in no event shall RC LIFI LLC, its officers, directors, employees, or founder Robert White be liable for any direct, indirect, punitive, incidental, special, or consequential damages resulting from your use of or inability to access this Website.
         </p>
       </section>
 
@@ -421,7 +421,7 @@ function TermsOfServiceContent() {
           For questions regarding these Terms and Conditions or to request commercial licensing permissions, contact:
         </p>
         <div className="rounded-2xl border border-border/80 bg-slate-50 p-6 space-y-3 text-sm text-slate-700">
-          <div className="font-bold text-foreground">RC LiFi LLC — Legal Administration</div>
+          <div className="font-bold text-foreground">RC LIFI LLC — Legal Administration</div>
           <div className="flex items-center gap-2">
             <MapPin className="h-4 w-4 text-primary shrink-0" />
             <span>7 Briercroft Office Park, Lubbock, Texas 79412, USA</span>

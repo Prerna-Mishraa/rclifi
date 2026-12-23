@@ -439,7 +439,7 @@ export function LumenFiShowcase() {
                 Dual-Spectrum Optical Wireless &amp; Ambient Lighting in One Column
               </h3>
               <p className="text-sm sm:text-base leading-relaxed text-white/75">
-                RC LiFi delivers official Lumen LiFi systems, enterprise engineering support, and deployment across North America. Explore full technical specifications, hardware options, and pre-orders on the official store at{" "}
+                RC LIFI delivers official Lumen LiFi systems, enterprise engineering support, and deployment across North America. Explore full technical specifications, hardware options, and pre-orders on the official store at{" "}
                 <a
                   href={LUMEN.product}
                   target="_blank"
@@ -465,7 +465,7 @@ export function LumenFiShowcase() {
                 to="/contact"
                 className="inline-flex min-h-[3rem] items-center justify-center rounded-full border border-white/25 px-6 text-sm font-semibold text-white transition-colors hover:border-white/50"
               >
-                Contact RC LiFi
+                Contact RC LIFI
               </Link>
             </div>
           </div>

@@ -110,7 +110,7 @@ function Hero() {
           className="mt-6 text-lg sm:text-xl leading-relaxed text-muted-foreground max-w-3xl animate-fade-up mx-auto font-normal"
           style={{ animationDelay: "0.4s" }}
         >
-          RC LiFi replaces vulnerable radio frequency (RF) waves with secure, high-speed optical wireless communication: LiFi (Light Fidelity)—unifying everyday <strong className="text-foreground font-semibold">Wi-Fi 7</strong> with light-speed <strong className="text-foreground font-semibold">Li-Fi</strong>, confining your data to the room, eliminating interference, and guaranteeing reliability for homes, workspaces, and mission-critical operations.
+          RC LIFI replaces vulnerable radio frequency (RF) waves with secure, high-speed optical wireless communication: LiFi (Light Fidelity)—unifying everyday <strong className="text-foreground font-semibold">Wi-Fi 7</strong> with light-speed <strong className="text-foreground font-semibold">Li-Fi</strong>, confining your data to the room, eliminating interference, and guaranteeing reliability for homes, workspaces, and mission-critical operations.
         </p>
 
         <div
@@ -141,7 +141,7 @@ function Hero() {
             <div className="relative aspect-[21/9] rounded-2xl overflow-hidden bg-slate-900 group">
               <img
                 src="/lifi_light_bg.png"
-                alt="RC LiFi Optical Environment"
+                alt="RC LIFI Optical Environment"
                 className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-slate-950/20 to-transparent" />
@@ -203,7 +203,7 @@ function MissionStatement() {
         <div className="mt-10 flex items-center justify-center gap-3">
           <span className="h-px w-8 bg-slate-800" />
           <span className="text-[11px] font-medium tracking-[0.2em] text-slate-400 uppercase">
-            RC LiFi Leadership Commitment
+            RC LIFI Leadership Commitment
           </span>
           <span className="h-px w-8 bg-slate-800" />
         </div>
@@ -220,13 +220,13 @@ const ADVANTAGES = [
   {
     id: "bandwidth",
     icon: Zap,
-    badge: "10,000× Spectrum",
+    badge: "1,000× Spectrum",
     badgeColor: "bg-cyan-50 text-cyan-800 border-cyan-200",
     accentGradient: "from-cyan-500 to-blue-600",
     title: "Massive Optical Bandwidth",
     tagline: "Unclogging saturated radio channels with pure light.",
     summary:
-      "Operating across 200–800 Terahertz of optical spectrum, LiFi bypasses crowded 2.4 / 5 / 6 GHz radio bands to eliminate packet congestion and electromagnetic noise.",
+      "Operating across 400–790 THZ of optical spectrum, LiFi bypasses crowded 2.4 / 5 / 6 GHz radio bands to eliminate packet congestion and electromagnetic noise.",
     highlights: [
       { title: "Zero RF Congestion", desc: "Immune to microwaves, baby monitors, and neighbor Wi-Fi noise." },
       { title: "Multi-User Density", desc: "Maintains high throughput without bandwidth collapse during peak hours." },
@@ -280,7 +280,7 @@ function NewContentSections() {
             Engineered Where Radio Frequencies Fail
           </h2>
           <p className="mt-4 text-base sm:text-lg text-muted-foreground max-w-2xl mx-auto">
-            Explore how RC LiFi redefines bandwidth, privacy, and infrastructure efficiency for modern living and enterprise spaces.
+            Explore how RC LIFI redefines bandwidth, privacy, and infrastructure efficiency for modern living and enterprise spaces.
           </p>
         </div>
 
@@ -358,7 +358,7 @@ function SecurityVisualization() {
               Interactive Room Boundary <br /> Security Visualization
             </h2>
             <p className="mt-6 text-lg text-muted-foreground leading-relaxed">
-              Traditional Wi-Fi radiates through drywalls, glass, and doors, allowing eavesdroppers outside the perimeter to intercept packet traces. RC LiFi keeps 100% of data enclosed inside lit optical cones.
+              Traditional Wi-Fi radiates through drywalls, glass, and doors, allowing eavesdroppers outside the perimeter to intercept packet traces. RC LIFI keeps 100% of data enclosed inside lit optical cones.
             </p>
 
             <div className="mt-10 flex flex-col sm:flex-row items-stretch gap-3 rounded-3xl bg-slate-100/80 p-2 border border-border shadow-inner backdrop-blur-sm">
@@ -382,7 +382,7 @@ function SecurityVisualization() {
               >
                 {mode === "lifi" && <span className="absolute left-4 flex h-2.5 w-2.5"><span className="animate-pulse absolute inline-flex h-full w-full rounded-full bg-cyan-300 opacity-75"></span><span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-cyan-400"></span></span>}
                 <ShieldCheck className="h-4 w-4" />
-                RC LiFi Secured
+                RC LIFI Secured
               </button>
             </div>
 
@@ -391,7 +391,7 @@ function SecurityVisualization() {
                 {mode === "wifi" ? (
                   <><Flame className="h-4 w-4 text-rose-500" /> Wi-Fi Vulnerability:</>
                 ) : (
-                  <><CheckCircle2 className="h-4 w-4 text-cyan-500" /> RC LiFi Security Guarantee:</>
+                  <><CheckCircle2 className="h-4 w-4 text-cyan-500" /> RC LIFI Security Guarantee:</>
                 )}
               </h4>
               <p className="mt-2 text-sm text-muted-foreground leading-relaxed">
@@ -511,7 +511,7 @@ function InteractiveDemos() {
             Live LiFi Performance Simulations
           </h2>
           <p className="mt-4 text-lg text-muted-foreground">
-            Test and benchmark RC LiFi against legacy wireless networks in real-time.
+            Test and benchmark RC LIFI against legacy wireless networks in real-time.
           </p>
 
           {/* Tab Selector */}
@@ -580,7 +580,7 @@ function InteractiveDemos() {
                 },
                 {
                   id: "lifi",
-                  title: "RC LiFi Optical",
+                  title: "RC LIFI Optical",
                   speed: "Fast Throughput",
                   latency: "< 0.5 ms",
                   spectrum: "200,000 - 800,000 GHz",
@@ -698,7 +698,7 @@ function InteractiveDemos() {
                     <div className="text-xl font-bold text-rose-400">+42 ms Ping</div>
                   </div>
                   <div>
-                    <div className="text-xs text-slate-400">RC LiFi Latency</div>
+                    <div className="text-xs text-slate-400">RC LIFI Latency</div>
                     <div className="text-xl font-bold text-cyan-400">0.2 ms Solid</div>
                   </div>
                 </div>
@@ -714,7 +714,7 @@ function InteractiveDemos() {
               <div className="lg:col-span-5 space-y-6">
                 <h3 className="text-2xl font-bold text-foreground">Optical Coverage Beam Simulator</h3>
                 <p className="mt-2 text-sm text-muted-foreground">
-                  Adjust ceiling height and beam dispersion angle to calculate room coverage diameter for RC LiFi optical transceivers.
+                  Adjust ceiling height and beam dispersion angle to calculate room coverage diameter for RC LIFI optical transceivers.
                 </p>
 
                 <div>
@@ -833,7 +833,7 @@ function InteractiveDemos() {
                   {/* LiFi Stability */}
                   <div className="rounded-2xl border border-cyan-200 bg-cyan-50 p-4">
                     <div className="flex items-center justify-between text-sm font-bold text-primary">
-                      <span>RC LiFi Speed per User</span>
+                      <span>RC LIFI Speed per User</span>
                       <span>Consistently Fast</span>
                     </div>
                     <div className="mt-2 h-2 w-full overflow-hidden rounded-full bg-cyan-200">
@@ -935,7 +935,7 @@ function OilAndGasSection() {
               </div>
               <h3 className="text-xl font-bold text-white">Intrinsically Safe Compliance</h3>
               <p className="mt-3 text-sm text-slate-300 leading-relaxed font-normal bg-slate-950/60 p-4 rounded-2xl border border-slate-800">
-                Unlike radio frequency signals, optical light carries zero spark or thermal ignition hazard. RC LiFi provides certified intrinsically safe data transfer engineered for Zone 0, 1, and 2 hazardous extraction and refining environments.
+                Unlike radio frequency signals, optical light carries zero spark or thermal ignition hazard. RC LIFI provides certified intrinsically safe data transfer engineered for Zone 0, 1, and 2 hazardous extraction and refining environments.
               </p>
             </div>
             <div className="mt-6 border-t border-slate-800 pt-4 text-xs font-semibold text-amber-400 flex items-center gap-2">
@@ -1002,7 +1002,7 @@ function MeetTheFounder() {
             <div className="relative aspect-video md:aspect-[21/9]">
               <img
                 src="/Robert White.jpg"
-                alt="Robert White - Founder of RC LiFi"
+                alt="Robert White - Founder of RC LIFI"
                 className="h-full w-full object-cover object-center"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/20 to-transparent mix-blend-multiply" />
@@ -1020,7 +1020,7 @@ function MeetTheFounder() {
                   <div className="space-y-8">
                     <div>
                       <h3 className="text-3xl font-extrabold text-slate-900 tracking-tight">Robert White</h3>
-                      <p className="text-primary font-bold tracking-wide uppercase text-sm mt-2">Founder of RC LiFi</p>
+                      <p className="text-primary font-bold tracking-wide uppercase text-sm mt-2">Founder of RC LIFI</p>
                     </div>
 
                     <div className="relative pt-6">
@@ -1053,13 +1053,13 @@ function MeetTheFounder() {
                     <span className="text-5xl font-black text-primary float-left mr-3 mt-1 leading-none">M</span>y background in the energy sector spans over a decade, starting in 2013 as a commercial driver in the Permian Basin. Throughout those years, I drove truck across nearly every major sector of the field— supporting production facilities, gas plants, midstream facilities, cathodic protection, booster stations, drilling rigs, frac setups, and wireline operations. Since January 2023, I’ve also served as a Lease Operator overseeing daily operations.
                   </p>
                   <p>
-                    Having spent years on the front lines of production, I saw a persistent industry challenge: <strong className="text-slate-900 font-semibold">the critical need for reliable, high-speed field connectivity where traditional networks fall short.</strong> I founded RC LiFi to solve this problem. We provide intrinsically safe Light Fidelity (LiFi) technology utilizing infrared transmission rather than radio frequencies. The result is secure, RF-free, high-speed data transfer built specifically for the demands of hazardous and signal-restricted oilfield environments.
+                    Having spent years on the front lines of production, I saw a persistent industry challenge: <strong className="text-slate-900 font-semibold">the critical need for reliable, high-speed field connectivity where traditional networks fall short.</strong> I founded RC LIFI to solve this problem. We provide intrinsically safe Light Fidelity (LiFi) technology utilizing infrared transmission rather than radio frequencies. The result is secure, RF-free, high-speed data transfer built specifically for the demands of hazardous and signal-restricted oilfield environments.
                   </p>
                   <p>
                     When I’m not innovating field communications, I’m spending quality time with my family—the original inspiration that drove me to build a career in the Permian Basin and the foundation behind everything I do.
                   </p>
                   <p>
-                    Under our leadership, RC LiFi is expanding access to next-generation optical wireless technology across all industries, including Oil & Gas, commercial enterprises, small businesses, and residential setups.
+                    Under our leadership, RC LIFI is expanding access to next-generation optical wireless technology across all industries, including Oil & Gas, commercial enterprises, small businesses, and residential setups.
                   </p>
                 </div>
               </div>

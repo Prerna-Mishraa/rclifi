@@ -78,24 +78,33 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "RC LiFi — Light Fidelity | Fast High-Speed Optical Wireless Internet" },
+      { title: "RC LIFI — Light Fidelity | Fast High-Speed Optical Wireless Internet" },
       {
         name: "description",
         content:
-          "RC LiFi delivers secure, Fast high-speed optical wireless communication (LiFi) — confining data to the room, eliminating radio frequency interference, and guaranteeing reliability for mission-critical operations.",
+          "RC LIFI delivers internet through light for homes, smart homes, small businesses, industry, and military and defense. The LIFI Lamp is available for pre-order.",
       },
-      { name: "author", content: "RC LiFi" },
+      { name: "author", content: "RC LIFI" },
       {
         property: "og:title",
-        content: "RC LiFi — Light Fidelity | Fast High-Speed Optical Wireless Internet",
+        content: "RC LIFI — Light Fidelity | Fast High-Speed Optical Wireless Internet",
       },
       {
         property: "og:description",
         content:
-          "Secure, Fast optical wireless communication for defense, healthcare, oil & gas, industrial, and enterprise environments.",
+          "RC LIFI delivers internet through light for homes, smart homes, small businesses, industry, and military and defense. The LIFI Lamp is available for pre-order.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
+      {
+        name: "twitter:title",
+        content: "RC LIFI — Light Fidelity | Fast High-Speed Optical Wireless Internet",
+      },
+      {
+        name: "twitter:description",
+        content:
+          "RC LIFI delivers internet through light for homes, smart homes, small businesses, industry, and military and defense. The LIFI Lamp is available for pre-order.",
+      },
     ],
     links: [
       { rel: "stylesheet", href: appCss },
